@@ -12,6 +12,37 @@ I build scalable backend systems, focused on high performance and distributed ar
   <a href="mailto:adityasonawane2222@gmail.com"><img src="assets/email.svg" width="22" height="22" alt="Email" /></a>
 </p>
 
+### Apps
+
+<table>
+  <tr>
+    <td align="center" width="270" valign="top">
+      <br />
+      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.gridsketch"><img src="https://raw.githubusercontent.com/aditya781/art/master/assets/images/app-icon.png" width="80" height="80" alt="GridSketch icon" /></a><br /><br />
+      <b>GridSketch</b><br />
+      A grid drawing aid for artists<br /><br />
+      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.gridsketch">Google Play</a> · <a href="https://github.com/aditya781/art">Code</a>
+      <br /><br />
+    </td>
+    <td align="center" width="270" valign="top">
+      <br />
+      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.linedrawing"><img src="https://play-lh.googleusercontent.com/SF4VPzNjloyLi6gmxbafxGZj6CwGDFupKNSaCJlPdfVlU9RMfSFeAbnMcReQvJr-bPeIbZB0QW93vD8eEU0Ypw=s192" width="80" height="80" alt="Line Drawing icon" /></a><br /><br />
+      <b>Line Drawing</b><br />
+      A one-stroke puzzle game<br /><br />
+      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.linedrawing">Google Play</a>
+      <br /><br />
+    </td>
+    <td align="center" width="270" valign="top">
+      <br />
+      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.wordle"><img src="https://play-lh.googleusercontent.com/CNkBNxre2Gxg3uVHDw0jhBvbVaNulsJGDkHdAfd2taBLhenVxQ2URBuUBuYxhv-bhm0MslYd8RTQsxrVaM0YFn0=s192" width="80" height="80" alt="WordRush icon" /></a><br /><br />
+      <b>WordRush</b><br />
+      A word puzzle game<br /><br />
+      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.wordle">Google Play</a>
+      <br /><br />
+    </td>
+  </tr>
+</table>
+
 ### Experience
 
 <table>
@@ -59,37 +90,6 @@ I build scalable backend systems, focused on high performance and distributed ar
   <tr>
     <td width="250" valign="top"><b>Mobile</b></td>
     <td width="560" valign="top"><code>React Native</code> <code>Redux</code></td>
-  </tr>
-</table>
-
-### Apps
-
-<table>
-  <tr>
-    <td align="center" width="270" valign="top">
-      <br />
-      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.gridsketch"><img src="https://raw.githubusercontent.com/aditya781/art/master/assets/images/app-icon.png" width="80" height="80" alt="GridSketch icon" /></a><br /><br />
-      <b>GridSketch</b><br />
-      A grid drawing aid for artists<br /><br />
-      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.gridsketch">Google Play</a> · <a href="https://github.com/aditya781/art">Code</a>
-      <br /><br />
-    </td>
-    <td align="center" width="270" valign="top">
-      <br />
-      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.linedrawing"><img src="https://play-lh.googleusercontent.com/SF4VPzNjloyLi6gmxbafxGZj6CwGDFupKNSaCJlPdfVlU9RMfSFeAbnMcReQvJr-bPeIbZB0QW93vD8eEU0Ypw=s192" width="80" height="80" alt="Line Drawing icon" /></a><br /><br />
-      <b>Line Drawing</b><br />
-      A one-stroke puzzle game<br /><br />
-      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.linedrawing">Google Play</a>
-      <br /><br />
-    </td>
-    <td align="center" width="270" valign="top">
-      <br />
-      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.wordle"><img src="https://play-lh.googleusercontent.com/CNkBNxre2Gxg3uVHDw0jhBvbVaNulsJGDkHdAfd2taBLhenVxQ2URBuUBuYxhv-bhm0MslYd8RTQsxrVaM0YFn0=s192" width="80" height="80" alt="WordRush icon" /></a><br /><br />
-      <b>WordRush</b><br />
-      A word puzzle game<br /><br />
-      <a href="https://play.google.com/store/apps/details?id=com.adityasonawane.wordle">Google Play</a>
-      <br /><br />
-    </td>
   </tr>
 </table>
 
